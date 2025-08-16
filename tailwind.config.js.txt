@@ -1,0 +1,34 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        inter: ['Inter', 'sans-serif'],
+      },
+      fontSize: {
+        'xxs': '0.625rem', // 10px
+      },
+      colors: {
+        cat: {
+          food: { main: '#dc2626', accent: '#ef4444' },
+          housing: { main: '#f97316', accent: '#fb923c' },
+          health: { main: '#e11d48', accent: '#f43f5e' },
+          education: { main: '#10b981', accent: '#34d399' },
+          pets: { main: '#c026d3', accent: '#d946ef' },
+          gaming: { main: '#2563eb', accent: '#3b82f6' },
+          leisure: { main: '#0891b2', accent: '#06b6d4' },
+          work: { main: '#4f46e5', accent: '#6366f1' },
+          debt: { main: '#404040', accent: '#525252' },
+          salary: { main: '#16a34a', accent: '#22c55e' },
+          utilities: { main: '#d97706', accent: '#f59e0b' },
+          neutral: { main: '#64748b', accent: '#94a3b8' },
+        }
+      }
+    },
+  },
+  plugins: [],
+}
